@@ -14,7 +14,7 @@ from concurrent.futures import ThreadPoolExecutor
 # ==========================================
 SRC_FILE = "src.txt"
 OUTPUT_FILE = "sub/sub"
-BRAND_NAME = "White"
+BRAND_NAME = "EMS"
 MAX_THREADS = 50
 
 # مسیر فایل‌های دیتابیس آفلاین
@@ -26,7 +26,7 @@ GEO_CACHE = {}
 VALID_PROTOCOLS = (
     "vmess://", "vless://", "trojan://", "ss://", "http://", "https://", 
     "hysteria://", "hysteria2://", "hy2://", "socks://", "socks5://", 
-    "tuic://", "wireguard://", "wg://", "anytls://", "sstp://"
+    "tuic://", "wireguard://", "wg://", "anytls://", "sstp://", "slipnet-enc://", "slipnet://", "stormdns://", "cottendns://", "whitedns://", "masterdns://", "ssh://", "nm-dns://", "nm-vless://",
 )
 
 # ==========================================
